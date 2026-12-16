@@ -254,12 +254,11 @@
             }
           }
         })
-        .catch(function () {
-          setStatus(
-            noteEl,
-            'Could not reach the GreenCanExport server. You can also send via WhatsApp or copy your enquiry below.',
-            'error'
-          );
+        .catch(function (err) {
+          var msg = (err && err.message === 'NO_SERVER')
+            ? 'Direct submission requires the backend server. Please use \u201cSend via WhatsApp\u201d or \u201cCopy enquiry text\u201d below to reach us.'
+            : 'Could not reach the GreenCanExport server. Please use \u201cSend via WhatsApp\u201d or \u201cCopy enquiry text\u201d below.';
+          setStatus(noteEl, msg, 'error');
         })
         .finally(function () {
           if (submitBtn) {
