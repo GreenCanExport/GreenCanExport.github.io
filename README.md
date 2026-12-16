@@ -4,14 +4,14 @@ India-based export sourcing and buyer-connection website for sugarcane bagasse f
 
 ## Live site
 
-**https://GreenCanExport.github.io/GreenCan.git.in/**
+**https://greencanexport.github.io/**
 
 ## Repositories
 
 | Repo | Purpose |
 |---|---|
 | `GreenCanExport/GreenCan` | Primary development repo |
-| `GreenCanExport/GreenCan.git.in` | GitHub Pages hosting repo |
+| `GreenCanExport/GreenCanExport.github.io` | GitHub Pages hosting repo |
 
 ## Project structure
 
@@ -31,8 +31,8 @@ app.py              Backend (FastAPI) — local/server use only
 git add .
 git commit -m "your message"
 
-GIT_SSH="e:/GreenCan/.venv/ssh/git-ssh.cmd" git push pages main
-GIT_SSH="e:/GreenCan/.venv/ssh/git-ssh.cmd" git push origin main
+GIT_SSH="e:/GreenCan/.venv/ssh/git-ssh.cmd" git push pages main   # → greencanexport.github.io
+GIT_SSH="e:/GreenCan/.venv/ssh/git-ssh.cmd" git push origin main  # → GreenCanExport/GreenCan
 ```
 
 GitHub Pages rebuilds automatically within ~30 seconds of every push.
