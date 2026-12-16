@@ -4,7 +4,17 @@ venv/
 ENV/
 env/
 
+# Secrets & local enquiry data (never push)
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.sqlite3
+*.xlsx
+
 # Python cache
 __pycache__/
 *.py[cod]
 *$py.class
+

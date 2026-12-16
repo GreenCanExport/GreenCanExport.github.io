@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Submit a buyer, supplier, or export coordination enquiry to GreenCanExport for Indian sugarcane bagasse food packaging."
+  />
+  <title>Send an Enquiry | GreenCanExport</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap">
+      <span>India-based export sourcing &amp; buyer connection</span>
+      <span>Serving importers, wholesalers &amp; food-service distributors worldwide</span>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="wrap navin">
+      <a aria-label="GreenCanExport home" class="brand" href="index.html">
+        <span class="logo">G</span>
+        <span>GreenCan<span>Export</span></span>
+      </a>
+      <nav aria-label="Primary navigation" class="links" id="navlinks">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#products">Products</a>
+        <a href="index.html#services">Our Services</a>
+        <a href="index.html#process">How It Works</a>
+        <a href="index.html#markets">Markets</a>
+        <a class="active" href="inquiry.html">Enquiry Form</a>
+      </nav>
+      <a class="btn navcta" href="index.html">← Back to overview</a>
+      <button aria-controls="navlinks" aria-expanded="false" aria-label="Open navigation" class="menu" id="menubtn" type="button">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap page-hero-inner">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Send an Enquiry</span>
+        </div>
+        <div class="eyebrow">Contact &amp; enquiries</div>
+        <h1>Tell us what you are looking for</h1>
+        <p>Buyers, Indian manufacturers and logistics partners can use this dedicated form to share product specifications, quantities and destination requirements.</p>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="contactgrid">
+          <aside class="contactbox">
+            <h3 style="margin-top:0">GreenCanExport</h3>
+            <p style="color:var(--muted);font-size:14px">India-based export sourcing and buyer connection agency for sugarcane bagasse food packaging.</p>
+            <div class="contactline"><small>Business location</small><strong>Talawade, Pimpri-Chinchwad (PCMC), Pune, Maharashtra, India</strong></div>
+            <div class="contactline"><small>Email</small><strong><a href="mailto:akshaybile85@gmail.com">akshaybile85@gmail.com</a></strong></div>
+            <div class="contactline"><small>Phone / WhatsApp</small><strong><a href="https://wa.me/919021941878" rel="noopener" target="_blank">+91 90219 41878 · Chat on WhatsApp</a></strong></div>
+            <div class="contactline"><small>Business enquiries</small><strong>Buyer sourcing · Supplier enquiries · Export coordination</strong></div>
+
+            <div class="contactline" style="margin-top:24px">
+              <small>Quick pre-fill options</small>
+              <div class="quick-pills" style="margin-top:8px">
+                <a class="quick-pill" href="inquiry.html?role=International+buyer&amp;destination=UAE">UAE Buyer</a>
+                <a class="quick-pill" href="inquiry.html?product=Clamshell+containers">Clamshells</a>
+                <a class="quick-pill" href="inquiry.html?product=Plates+and+bowls">Plates &amp; bowls</a>
+                <a class="quick-pill" href="inquiry.html?role=Indian+manufacturer+%2F+supplier">Manufacturer</a>
+              </div>
+            </div>
+          </aside>
+
+          <div class="inquiry-card">
+            <div class="security-badge">Protected enquiry · Bot-filtered &amp; sent directly to our export team</div>
+            <div class="prefill-banner" id="prefillBanner" role="status">
+              <span id="prefillText"></span>
+              <button class="prefill-reset" id="resetPrefill" type="button">Reset</button>
+            </div>
+
+            <form class="form" id="enquiryForm">
+              <div aria-hidden="true" class="hp-field">
+                <label for="website">Website</label>
+                <input autocomplete="off" id="website" name="website" tabindex="-1" type="text" />
+              </div>
+              <input id="form_token" name="form_token" type="hidden" />
+
+              <div class="field">
+                <label for="name">Your name *</label>
+                <input id="name" minlength="2" name="name" placeholder="Full name" required />
+              </div>
+              <div class="field">
+                <label for="company">Company name</label>
+                <input id="company" name="company" placeholder="Company / organisation" />
+              </div>
+              <div class="field">
+                <label for="email">Business email *</label>
+                <input id="email" name="email" placeholder="name@company.com" required type="email" />
+              </div>
+              <div class="field">
+                <label for="country">Country *</label>
+                <input id="country" minlength="2" name="country" placeholder="Your country" required />
+              </div>
+              <div class="field">
+                <label for="role">I am a *</label>
+                <select id="role" name="role">
+                  <option value="International buyer">International buyer</option>
+                  <option value="Indian manufacturer / supplier">Indian manufacturer / supplier</option>
+                  <option value="Distributor / wholesaler">Distributor / wholesaler</option>
+                  <option value="Other business enquiry">Other business enquiry</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="product">Product of interest</label>
+                <select id="product" name="product">
+                  <option value="Clamshell containers">Clamshell containers</option>
+                  <option value="Plates and bowls">Plates and bowls</option>
+                  <option value="Compartment trays">Compartment trays</option>
+                  <option value="Multiple bagasse products">Multiple bagasse products</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="quantity">Estimated quantity</label>
+                <input id="quantity" name="quantity" placeholder="e.g. 10,000 pieces / month" />
+              </div>
+              <div class="field">
+                <label for="destination">Destination market</label>
+                <input id="destination" name="destination" placeholder="e.g. UAE" />
+              </div>
+              <div class="field full">
+                <label for="message">Your requirement *</label>
+                <textarea
+                  id="message"
+                  minlength="10"
+                  name="message"
+                  placeholder="Please share sizes, specifications, quantity, target price, delivery timeline or any other details."
+                  required
+                ></textarea>
+              </div>
+              <div class="field full">
+                <div class="form-actions">
+                  <button class="btn" id="submitBtn" type="submit">Send protected enquiry ↗</button>
+                  <button class="btn soft-outline" id="whatsappSubmit" type="button">Send via WhatsApp</button>
+                  <button class="btn soft-outline" id="copyEnquiry" type="button">Copy enquiry text</button>
+                </div>
+                <p class="notice" id="formNote">
+                  Submits directly and securely to our export team (akshaybile85@gmail.com), or use WhatsApp / Copy below.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footgrid">
+        <div>
+          <a class="brand" href="index.html" style="color:white">
+            <span class="logo">G</span>
+            <span style="color:white">GreenCan<span style="color:var(--lime)">Export</span></span>
+          </a>
+          <p>Connecting international buyers with Indian manufacturers of sugarcane bagasse food packaging.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="index.html#about">About us</a>
+          <a href="index.html#products">Product range</a>
+          <a href="index.html#services">Our services</a>
+          <a href="index.html#process">How it works</a>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <a href="inquiry.html?role=International+buyer">Buyer enquiries</a>
+          <a href="inquiry.html?role=Indian+manufacturer+%2F+supplier">Supplier enquiries</a>
+          <a href="inquiry.html?source=Export+coordination">Export coordination</a>
+        </div>
+      </div>
+      <p class="disclaimer">GreenCanExport is presented as an export sourcing and coordination agency. Product availability, supplier credentials, prices, certifications, delivery timelines and import eligibility must be independently verified for each transaction. No manufacturing, certification, environmental or delivery guarantee is made by this website.</p>
+      <div class="copyright">
+        <span>© <span id="year"></span> GreenCanExport. All rights reserved.</span>
+        <span>Built for international B2B enquiries.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
